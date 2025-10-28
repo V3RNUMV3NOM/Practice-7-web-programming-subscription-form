@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма підписки</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <form id="subscription-form" class="subscription-form">
+            <h2>Підпишіться на розсилку</h2>
+            <p>Будьте в курсі новин та спеціальних пропозицій!</p>
+            
+            <div class="form-group">
+                <label for="email-input">Email</label>
+                <input 
+                    type="email" 
+                    id="email-input" 
+                    placeholder="example@email.com" 
+                    required
+                >
+                <p id="error-message" class="error-message" aria-live="polite"></p>
+            </div>
+            
+            <button type="submit" class="submit-btn">Підписатися</button>
+        </form>
+
+        <dialog id="success-dialog">
+            <div class="dialog-content">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Check_icon.svg/48px-Check_icon.svg.png" alt="Success Checkmark" class="success-icon">
+                <h2>Дякуємо за підписку!</h2>
+                <p>
+                    Підтвердження надіслано на вашу пошту: 
+                    <strong id="user-email"></strong>
+                </p>
+                <button id="close-dialog-btn" class="submit-btn">Закрити</button>
+            </div>
+        </dialog>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
